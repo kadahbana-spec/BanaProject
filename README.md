@@ -1,0 +1,2 @@
+# BanaProject
+smartNextjs proj
